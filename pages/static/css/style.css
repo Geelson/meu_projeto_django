@@ -1,0 +1,50 @@
+/* static/css/style.css */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f0f0; /* Um cinzento claro no fundo */
+    margin: 0;
+    padding: 0;
+}
+
+/* Estiliza o nosso cabeçalho e rodapé */
+header, footer {
+    background-color: #333; /* Um cinzento escuro */
+    color: white; /* Texto branco */
+    padding: 20px;
+    text-align: center;
+}
+
+header h2 {
+    margin: 0;
+}
+
+/* Estiliza o menu de navegação */
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #a0d8f0; /* Um azul claro para os links */
+    text-decoration: none;
+    padding: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white; /* Muda a cor quando passas o rato */
+}
+
+/* O conteúdo principal */
+main {
+    width: 80%;
+    margin: 20px auto; /* Centra o conteúdo e dá margem */
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px; /* Cantos arredondados */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Uma sombra leve */
+}
+
+h1 {
+    color: #333;
+}

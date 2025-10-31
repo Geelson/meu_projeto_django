@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block title %}Página Inicial{% endblock title %}
+
+{% block content %}
+    <h1>Olá, {{ nome_do_usuario }}!</h1>
+    <p>Isto é muito mais organizado!</p>
+
+    <hr>
+
+    <h3>Os teus dados (vindos do Python):</h3>
+    <ul>
+        <li>Idade: {{ idade }}</li>
+        <li>A tua linguagem preferida é: {{ linguagem_preferida }}</li>
+    </ul>
+{% endblock content %}
